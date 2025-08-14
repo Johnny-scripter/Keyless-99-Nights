@@ -1,0 +1,51 @@
+local Rayfield = loadstring(game:HttpGet('https://sirius.menu/rayfield'))()
+
+local Window = Rayfield:CreateWindow({
+   Name = "Fast Hub",
+   Icon = 0, 
+   LoadingTitle = "Fast Hub Suite",
+   LoadingSubtitle = "by EXTINCT",
+   ShowText = "Fast Hub", 
+   Theme = "Default", 
+
+   ToggleUIKeybind = "Q", -- The keybind to toggle the UI visibility (string like "K" or Enum.KeyCode)
+
+   DisableRayfieldPrompts = false,
+   DisableBuildWarnings = false, 
+
+   ConfigurationSaving = {
+      Enabled = true,
+      FolderName = nil, 
+      FileName = "FastHub"
+   },
+
+   Discord = {
+      Enabled = false, 
+      Invite = "noinvitelink", 
+      RememberJoins = true  
+   },
+
+   KeySystem = false, 
+   KeySettings = {
+      Title = "Untitled",
+      Subtitle = "Key System",
+      Note = "No method of obtaining the key is provided", 
+      FileName = "Key", 
+      SaveKey = true, 
+      GrabKeyFromSite = false, 
+      Key = {"Hello"} 
+   }
+})
+
+Rayfield:Destroy()
+Rayfield:IsVisible()
+Rayfield:SetVisibility(false)
+
+local PlayerTab = Window:CreateTab("Player", 4483362458) -- Title, Image
+local BringTab = Window:CreateTab("Bring", 4483362458) -- Title, Image
+
+local Section = Tab:CreateSection("Section Example")
+Section:Set("Section Example")
+
+local Divider = Tab:CreateDivider()
+Divider:Set(false) -- Whether the divider's visibility is to be set to true or false.
